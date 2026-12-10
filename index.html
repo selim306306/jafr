@@ -264,7 +264,7 @@ function run(){
   mothers.forEach((m,i)=>{h+='<div class="mom"><div class="ch">'+m+'</div><div class="lb">'+labels[i]+'</div></div>';});
   h+='</div>';
   h+='<div style="margin-top:14px">';
-  h+='<div class="step"><div class="k">اليوم</div><div class="v">'+hd+' من الشهر العربي ← الحرف '+m1+'</div></div>';
+  h+='<div class="step"><div class="k">اليوم</div><div class="v">'+fmt(hd)+' من الشهر العربي ← الحرف '+m1+'</div></div>';
   h+='<div class="step"><div class="k">المنزلة</div><div class="v">'+MANSIONS[mIdx]+' (المنزلة '+fmt(mIdx+1)+') ← الحرف '+m2+'</div></div>';
   h+='<div class="step"><div class="k">الطالع</div><div class="v">'+ZODIAC[zIdx].n+' ← الحرف '+m3+'</div></div>';
   h+='<div class="step"><div class="k">الاسم</div><div class="v">'+name+' في الثلث '+(third===1?'الأول':third===2?'الأوسط':'الأخير')+' ← الحرف '+m4+'</div></div>';
@@ -279,7 +279,7 @@ function run(){
   h+='<div><div class="n">عدد النقط</div><div class="b">'+fmt(dots)+'</div></div>';
   h+='<div><div class="n">عدد الألف</div><div class="b">'+fmt(alef)+'</div></div>';
   h+='</div>';
-  h+='<div class="chips" style="margin-top:12px"><span class="chip"><b>'+kabir+'</b>المدخل الكبير (مجموع الأعداد + عددها + الألف)</span><span class="chip"><b>'+dots+'</b>مدخل النقط</span><span class="chip"><b>'+L.length+'</b>مدخل الحروف</span></div>';
+  h+='<div class="chips" style="margin-top:12px"><span class="chip"><b>'+fmt(kabir)+'</b>المدخل الكبير (مجموع الأعداد + عددها + الألف)</span><span class="chip"><b>'+fmt(dots)+'</b>مدخل النقط</span><span class="chip"><b>'+fmt(L.length)+'</b>مدخل الحروف</span></div>';
   h+='<p class="small">النص بيقول «وعدد العلم» ومش بيوضح المقصود، فالمدخل الكبير محسوب من الأعداد وعدد الحروف وعدد الألف. والنص بعد كده بيسمّي خطوات (الاستنطاق، المستنطق، المرتفع، نظير الأهطمي، نظير الأبجدي، المستحضرة) من غير تعريف دقيق ولا مثال محلول، فمش محسوبة هنا.</p>';
   h+='</div>';
   h+='<div class="card"><h2><span class="dot" style="background:#f59e0b"></span>محاكاة التكسير · جدول ١٤×٨</h2><div class="tk">';
