@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>آلة الجفر الجامع</title>
+<meta name="theme-color" content="#0b1020">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{
+  font-family:'Tajawal',system-ui,-apple-system,'Segoe UI',sans-serif;
+  background:#0b1020;color:#e8eefc;min-height:100vh;
+  background-image:
+    radial-gradient(900px 500px at 85% -10%, rgba(94,120,255,.30), transparent 60%),
+    radial-gradient(700px 500px at 5% 10%, rgba(0,200,180,.18), transparent 60%),
+    radial-gradient(900px 700px at 50% 110%, rgba(180,90,255,.16), transparent 60%);
+  background-attachment:fixed;
+}
+.wrap{max-width:760px;margin:0 auto;padding:18px 16px 90px}
+header{display:flex;align-items:center;gap:14px;padding:8px 2px 18px}
+.logo{width:56px;height:56px;border-radius:18px;flex:0 0 auto;display:grid;place-items:center;
+  background:linear-gradient(145deg,#4f7cff,#8b5cf6 55%,#22d3ee);
+  box-shadow:0 10px 26px rgba(79,124,255,.45), inset 0 1px 0 rgba(255,255,255,.35)}
+.logo svg{width:30px;height:30px}
+h1{font-size:22px;margin:0;font-weight:800;letter-spacing:-.2px}
+.sub{font-size:13px;color:#9fb0d0;margin-top:3px}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 16px;scrollbar-width:none}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:0 0 auto;border:1px solid rgba(255,255,255,.10);background:rgba(255,255,255,.05);
+  color:#c8d5f0;padding:9px 16px;border-radius:999px;font:inherit;font-size:14px;font-weight:600;
+  cursor:pointer;transition:.2s;backdrop-filter:blur(10px)}
+.tab.on{background:linear-gradient(135deg,#4f7cff,#8b5cf6);color:#fff;border-color:transparent;
+  box-shadow:0 8px 22px rgba(79,124,255,.4)}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.075),rgba(255,255,255,.03));
+  border:1px solid rgba(255,255,255,.10);border-radius:22px;padding:18px;margin-bottom:14px;
+  backdrop-filter:blur(14px);box-shadow:0 14px 34px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.10)}
+.card h2{font-size:16px;margin:0 0 12px;font-weight:700;display:flex;align-items:center;gap:9px}
+.dot{width:9px;height:9px;border-radius:50%;flex:0 0 auto}
+label{display:block;font-size:13px;color:#9fb0d0;margin:12px 0 6px;font-weight:600}
+input,select,textarea{width:100%;background:rgba(9,14,30,.72);border:1px solid rgba(255,255,255,.13);
+  color:#eef3ff;border-radius:14px;padding:13px 14px;font:inherit;font-size:15px;outline:none;transition:.18s}
+input:focus,select:focus,textarea:focus{border-color:#6d8cff;box-shadow:0 0 0 3px rgba(109,140,255,.18)}
+textarea{min-height:84px;resize:vertical;line-height:1.6}
+select{appearance:none;background-image:linear-gradient(45deg,transparent 50%,#8ea2c8 50%);
+  background-position:left 18px center;background-size:7px 7px;background-repeat:no-repeat;padding-left:42px}
+.go{width:100%;margin-top:18px;border:0;border-radius:16px;padding:16px;font:inherit;font-size:17px;font-weight:800;
+  color:#fff;cursor:pointer;background:linear-gradient(135deg,#4f7cff,#8b5cf6 60%,#c026d3);
+  box-shadow:0 14px 34px rgba(110,80,255,.45),inset 0 1px 0 rgba(255,255,255,.3);transition:.15s}
+.go:active{transform:scale(.985)}
+.grid{display:grid;gap:10px}
+.m4{grid-template-columns:repeat(4,1fr)}
+.mom{background:rgba(10,16,34,.65);border:1px solid rgba(255,255,255,.10);border-radius:16px;padding:12px 8px;text-align:center}
+.mom .ch{font-size:30px;font-weight:800;line-height:1.15;
+  background:linear-gradient(160deg,#fff,#9db4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.mom .lb{font-size:11px;color:#8fa3c6;margin-top:5px;line-height:1.35}
+.step{display:flex;gap:11px;padding:11px 0;border-bottom:1px dashed rgba(255,255,255,.08);font-size:14px;line-height:1.65}
+.step:last-child{border-bottom:0}
+.step .k{flex:0 0 auto;font-weight:700;color:#9db4ff;font-size:12px;padding-top:3px;min-width:62px}
+.step .v{color:#dbe4f7}
+.q{font-size:13px;color:#8ea2c8;border-right:2px solid rgba(109,140,255,.5);padding:6px 11px 6px 0;margin:9px 0;line-height:1.7}
+.tk{display:grid;grid-template-columns:repeat(8,1fr);gap:4px;margin-top:6px}
+.tk div{aspect-ratio:1;display:grid;place-items:center;border-radius:8px;font-size:13px;font-weight:700;
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.07);color:#cfe0ff}
+.tk div.hit{background:linear-gradient(145deg,#f59e0b,#ef4444);color:#fff;border-color:transparent;
+  box-shadow:0 6px 16px rgba(239,68,68,.45)}
+.pos{display:grid;grid-template-columns:repeat(2,1fr);gap:10px;margin-top:12px}
+.pos div{background:rgba(10,16,34,.6);border:1px solid rgba(255,255,255,.1);border-radius:14px;padding:12px}
+.pos .n{font-size:12px;color:#8fa3c6}
+.pos .b{font-size:24px;font-weight:800;margin-top:3px;color:#8ef0d8}
+.warn{background:linear-gradient(150deg,rgba(245,158,11,.16),rgba(239,68,68,.10));
+  border:1px solid rgba(245,158,11,.35);border-radius:18px;padding:15px;font-size:14px;line-height:1.8;color:#ffe4b8}
+.ok{background:linear-gradient(150deg,rgba(16,185,129,.16),rgba(34,211,238,.10));
+  border:1px solid rgba(16,185,129,.35);border-radius:18px;padding:15px;font-size:14px;line-height:1.8;color:#c5f7e6}
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th,td{padding:9px 8px;text-align:right;border-bottom:1px solid rgba(255,255,255,.07)}
+th{color:#8fa3c6;font-weight:700;font-size:12px}
+td.g{font-size:20px;font-weight:800;color:#9db4ff;width:46px;text-align:center}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:8px}
+.chip{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.1);border-radius:10px;
+  padding:7px 11px;font-size:13px;color:#cfe0ff}
+.chip b{color:#fff;font-size:15px;margin-right:5px}
+.chap{border-radius:16px;padding:13px 15px;margin-bottom:9px;background:rgba(255,255,255,.045);
+  border:1px solid rgba(255,255,255,.08)}
+.chap .h{display:flex;gap:9px;align-items:baseline}
+.chap .num{font-size:12px;font-weight:800;color:#0b1020;background:linear-gradient(145deg,#22d3ee,#4f7cff);
+  border-radius:8px;padding:2px 8px;flex:0 0 auto}
+.chap .tt{font-weight:800;font-size:15px;color:#fff}
+.chap .pg{font-size:11.5px;color:#7f92b4;margin-right:auto;flex:0 0 auto}
+.chap p{margin:8px 0 0;font-size:13.5px;line-height:1.85;color:#b9c7e2}
+.hide{display:none}
+.small{font-size:12px;color:#8195b8;line-height:1.7;margin-top:10px}
+a{color:#8fb0ff}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="logo"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17M3.5 12h17"/><circle cx="12" cy="12" r="3" fill="#fff" stroke="none"/></svg></div>
+  <div><h1>آلة الجفر الجامع</h1><div class="sub">حاسبة الأمهات الأربع · مبنية على المطبوع الأزهري</div></div>
+</header>
+<div class="tabs">
+  <button class="tab on" data-t="calc">الحاسبة</button>
+  <button class="tab" data-t="tables">الجداول</button>
+  <button class="tab" data-t="chap">الفصول</button>
+  <button class="tab" data-t="verify">التحقق</button>
+</div>
+<section id="v-calc">
+  <div class="card">
+    <h2><span class="dot" style="background:#4f7cff"></span>السؤال</h2>
+    <label for="q">اكتب سؤالك</label>
+    <textarea id="q" placeholder="مثال: هل السفر للعمل هيفتح رزق؟"></textarea>
+    <label for="name">اسم السائل</label>
+    <input id="name" placeholder="الاسم كما يُنطق" value="محمد">
+    <label for="date">التاريخ</label>
+    <input id="date" type="date">
+    <div class="grid" style="grid-template-columns:1fr 1fr">
+      <div><label for="sign">برج الشمس</label><select id="sign"></select></div>
+      <div><label for="mansion">منزلة القمر</label><select id="mansion"></select></div>
+    </div>
+    <div class="small" id="autoNote">التاريخ والبرج والمنزلة بيتحسبوا تلقائي من تاريخ اليوم. تقدر تعدّلهم.</div>
+    <button class="go" id="run">استخرج الأمهات</button>
+  </div>
+  <div id="out" class="hide"></div>
+</section>
+
+<section id="v-tables" class="hide">
+  <div class="card">
+    <h2><span class="dot" style="background:#22d3ee"></span>جدول أبجد (٢٨ حرفاً)</h2>
+    <div class="chips" id="abjadChips"></div>
+    <p class="small">الترتيب: أبجد هوز حطي كلمن سعفص قرشت ثخذ ضظغ. وهو أساس كل حسابات الكتاب.</p>
+  </div>
+  <div class="card">
+    <h2><span class="dot" style="background:#a855f7"></span>خاتم الأهطمي (ص ١٠)</h2>
+    <div class="chips" id="ahatmiChips"></div>
+    <p class="small">ترتيب: أهطم فشذ / بون صتض / جزكس قثظ / دحل عر خغ. منقول بثقة كاملة.</p>
+  </div>
+  <div class="card">
+    <h2><span class="dot" style="background:#f59e0b"></span>منازل القمر وحروفها</h2>
+    <div class="chips" id="manChips"></div>
+    <p class="small">الكتاب مافيهوش جدول منازل مطبوع. فيه القاعدة في ص ٧: المنزلة الأولى (الشرطين) = ا، والآخرة (الرشا) = غ، وكل منزلة بحرف بالترتيب. الجدول ده مبني على القاعدة دي، وأسماء المنازل من المعرفة الفلكية.</p>
+  </div>
+  <div class="card">
+    <h2><span class="dot" style="background:#ec4899"></span>البروج وحروفها (ص ١٢)</h2>
+    <div class="chips" id="zodChips"></div>
+    <p class="small">نقل بثقة متوسطة: الخانات في المطبوع فيها أكتر من حرف، والمطبوع كتب «ثورة» بدل الثور وكرر «حوت» مرتين. الحرف الأول هو المستخدم افتراضياً.</p>
+  </div>
+  <div class="card">
+    <h2><span class="dot" style="background:#10b981"></span>الكواكب السبعة وأعدادها (ص ١٢)</h2>
+    <table><thead><tr><th>الكوكب</th><th>العدد</th><th>يُعدّ بـ</th></tr></thead><tbody id="plBody"></tbody></table>
+  </div>
+  <div class="card">
+    <h2><span class="dot" style="background:#ef4444"></span>حروف الأيام (ص ١٣)</h2>
+    <table><thead><tr><th>اليوم</th><th>الحرف</th><th>اليوم</th><th>الحرف</th><th>اليوم</th><th>الحرف</th></tr></thead><tbody id="dayBody"></tbody></table>
+    <p class="small">اليوم ١ = ا، ثم أبجد بالترتيب لحد اليوم ٢٨ = غ، ثم اليوم ٢٩ = ا واليوم ٣٠ = ب. العمود ده متحقق بالكامل.</p>
+  </div>
+</section>
+
+<section id="v-chap" class="hide"><div id="chapList"></div></section>
+
+<section id="v-verify" class="hide">
+  <div class="card">
+    <h2><span class="dot" style="background:#f59e0b"></span>المثال الوحيد في الكتاب</h2>
+    <p style="font-size:14px;line-height:1.85;color:#c8d5f0">ص ٨: «لو كان السؤال في خمسة عشر من رجب، والشمس في الجوزاء، والقمر في البلدة، واسم السائل أحمد، فيكون الأمهات بهذا الترتيب: س، ى، س، م».</p>
+    <div class="chips" style="margin-top:12px">
+      <span class="chip"><b>س</b>حرف اليوم</span><span class="chip"><b>ى</b>حرف الطالع</span>
+      <span class="chip"><b>س</b>حرف المنزلة</span><span class="chip"><b>م</b>حرف الاسم</span>
+    </div>
+    <div class="ok" style="margin-top:14px">
+      <b>مطابق للقاعدة:</b> اليوم ١٥ ← الحرف الخامس عشر في أبجد = س ✓<br>
+      أحمد في الثلث الأوسط ← الحرف الثالث = م ✓
+    </div>
+    <div class="warn" style="margin-top:10px">
+      <b>مخالف للقاعدة:</b> البلدة هي المنزلة ٢١، وحرفها بالتسلسل = ش، لكن المثال مكتوب فيه س ✗<br>
+      والجوزاء في جدول ص ١٢ حروفها خ ي ض، والمثال خد ى ✗
+    </div>
+  </div>
+  <div class="card">
+    <h2><span class="dot" style="background:#ef4444"></span>اللي الآلة مبتعملهوش</h2>
+    <p style="font-size:14px;line-height:1.9;color:#c8d5f0">الكتاب بيقول بعد ما تطلع المتحصل: «فتدخل بتلك الحروف الأربعة في صحائف الجفر الجامع». والصحائف هي ٢٨ صحيفة × ٢٨ سطر × ٢٨ بيت، مكتوب فيها الكلام اللي بيتقرأ منه الجواب. <b>الصحائف دي مش موجودة</b> في المطبوع ولا في أي نسخة مطبوعة.</p>
+    <p style="font-size:14px;line-height:1.9;color:#c8d5f0;margin-top:10px">فالآلة بتطلع المفاتيح والموضع بدقة، ومابتطلعش الجواب. أي حد يقول لك إنه بيطلع الجواب من غير الصحائف، بيخمّن.</p>
+  </div>
+  <div class="card">
+    <h2><span class="dot" style="background:#22d3ee"></span>المصادر</h2>
+    <p class="small">المطبوع: مطبعة الكليات الأزهرية، ٣٥ صفحة، نسخة مصورة على
+      <a href="https://archive.org/details/20220921_20220921_0021" target="_blank" rel="noopener">archive.org</a>.
+      النسخة المصورة ناقصة الصفحات ١–٣. المخطوط الكامل (١٤٨ وجهاً) على
+      <a href="https://archive.org/details/20191106_20191106_2315" target="_blank" rel="noopener">archive.org</a>.</p>
+    <p class="small">جدول التكسير في ص ٩ مطبوع مائل وصغير في المسح المتاح، ومقروءش بثقة. فالمحرّك بيستخدم القاعدة المكتوبة في ص ٨، ومبيستخدمش الجدول المطبوع.</p>
+  </div>
+</section>
+</div>
+<script>
+const ABJAD='ابجدهوزحطيكلمنسعفصقرشتثخذضظغ'.split('');
+const MANSIONS=['الشرطين','البطين','الثريا','الدبران','الهقعة','الهنعة','الذراع','النثرة','الطرف','الجبهة','الزبرة','الصرفة','العواء','السماك','الغفر','الزبانى','الإكليل','القلب','الشولة','النعائم','البلدة','سعد الذابح','سعد بلع','سعد السعود','سعد الأخبية','الفرغ المقدم','الفرغ المؤخر','الرشا'];
+const ZODIAC=[{n:'الحمل',l:['ن','ح','ف']},{n:'الثور',l:['غ','ظ','م','ذ']},{n:'الجوزاء',l:['خ','ي','ض']},{n:'السرطان',l:['ص','ل','د','ر']},{n:'الأسد',l:['د','ط','ح']},{n:'السنبلة',l:['ر','ب','ق']},{n:'الميزان',l:['ض','ج']},{n:'العقرب',l:['ر','ت','ن']},{n:'القوس',l:['و','د','ش']},{n:'الجدي',l:['ص','ذ']},{n:'الدلو',l:['ط','ل','ك','ح','ت']},{n:'الحوت',l:['ح','ف']}];
+const AHATMI=[['ا','ه','ط','م','ف','ش','ذ'],['ب','و','ي','ن','ص','ت','ض'],['ج','ز','ك','س','ق','ث','ظ'],['د','ح','ل','ع','ر','خ','غ']];
+const PLANETS=[['القمر','٣٦٠','أدوار'],['عطارد','٣٣٠','درج'],['الزهرة','٢٨٢٨','منازل'],['الشمس','١٢١٢','بروج'],['المريخ','٩٩','أفلاك'],['المشتري','٧٧','دراري'],['زحل','٤٤','طبائع']];
+const CHAPTERS=[
+ ['١','باب مدينة العلوم','٤','المفتتح. علي على منبر الكوفة وخطبة البيان: «سلوني قبل أن تفقدوني، سلوني عن طرق السماء فإني أعرف بها من طرق الأرض». جعفر الصادق حاضر، كتب ما سمعه على رقّ من جلد الجفر، ثم رتّبه وبوّبه وحوّله إلى رموز حروف. وفيه حكاية التفاحتين وقول النبي: «يا بن أعقب قدّم وأخّر، فإن من أفشى سر الربوبية كفر».'],
+ ['٢','تعريف الجفر وأسماؤه','٤–٥','الجفر والجامعة، مفتاح اللوح والقلم، مفتاح الحكمة، العلم المكنوز والسر المصون. الحرفيون: القضاء والقدر. الصوفية: مفتاح أسرار الغيوب. أهل الملاحم: سرّ حوادث الدهور. وفيه اختلاف الناس في التكسير: صغير بطريق أبجد وهو المتداول، وكبير، وحرفي وهو مذهب أفلاطون، وعددي.'],
+ ['٣','تعريف الجفر الجامع','٥','الحساب الشهير: ٢٨ باباً، كل باب ٢٨ صفحة، كل صفحة ٢٨ سطراً، كل سطر ٢٨ بيتاً، كل بيت أربعة أحرف. فيكون ٧٨٤ صفحة و٢١٩٥٢ سطراً و٦١٤٦٥٦ بيتاً. وسمّاه «الصناعات الهندسية المتناسبة»: نسبة الأبواب إلى الصفحات كنسبة السطور إلى البيوت.'],
+ ['٤','وضع كتاب الجفر','٦','كيف تُرسم بيوت الجدول. أول بيت أربع ألفات: الأولى للكتاب والثانية للصفحة والثالثة للسطر والرابعة للبيت. ثم يُبدَّل كل حرف بحروف أبجد بالترتيب.'],
+ ['٥','طريق الاستخراج الأول','٧–٨','الأمهات الأربع: حرف اليوم من الشهر العربي، وحرف منزلة القمر، وحرف برج الشمس، وحرف من اسم السائل بحسب ثلث الشهر. ثم تُكسَّر في جدول ١٤×٨، وآخر البيوت الأربعة هو المتحصل، وبها تدخل في صحائف الجفر.'],
+ ['٦','الطريق الثاني','٩–١٠','ثلاثة مداخل: كبير، ونقط، وحروف. ثم الاستنطاق فالمستنطق فالمرتفع فنظير الأهطمي فنظير الأبجدي فالمستحضرة فالمستحصلة. وفيها خاتم الأهطمي وخاتم الأبجدي.'],
+ ['٧','الاستخراج من الصحيفة','١١','بعد الدخول بالحروف في الصحيفة: تأخذ الحروف اللفظية والمكتوبية والسرورية وتكتب كل قسم في ورقة. ثم من ابتداء الصحيفة إلى موضع الاسم = الماضي، وفي سطر المستحصلة = الحال، ومن الموضع إلى آخر الصحيفة = المستقبل.'],
+ ['٨','الخاتمة: جداول الحروف','١٢–١٣','جدول البروج وحروفها، وجدول الكواكب السبعة وأعدادها، وجدول حروف الأيام الثلاثين.'],
+ ['٩','الرسالة اليمانية','١٤–٣٥','قسم ثانٍ مذيّل بالكتاب: دخول السنة العربية، طالع السنة، كسوف الشمس وخسوف القمر، البرق والرعد والمطر في نيسان، دلائل الأسبوع، الأيام المنحوسة، ساعات الليل والنهار، الكواكب والساعات السعيدة والنحسة، علامات الحياة والأمات، سعة الرزق، المندل، موافقة الزوجين، ورؤية الأهلة.']
+];
+// ===== فلك =====
+function jd(d){return d.getTime()/86400000+2440587.5;}
+function norm(x){x=x%360;return x<0?x+360:x;}
+function sunLon(d){const n=jd(d)-2451545.0;const L=norm(280.460+0.9856474*n),g=norm(357.528+0.9856003*n)*Math.PI/180;return norm(L+1.915*Math.sin(g)+0.020*Math.sin(2*g));}
+function moonLon(d){const n=jd(d)-2451545.0;const Lp=norm(218.316+13.176396*n),M=norm(134.963+13.064993*n)*Math.PI/180,D=norm(297.850+12.190749*n)*Math.PI/180,M1=norm(357.529+0.98560028*n)*Math.PI/180,F=norm(93.272+13.229350*n)*Math.PI/180;return norm(Lp+6.289*Math.sin(M)+1.274*Math.sin(2*D-M)+0.658*Math.sin(2*D)+0.214*Math.sin(2*M)-0.186*Math.sin(M1)-0.114*Math.sin(2*F));}
+const AYAN=24.2;
+function mansionOf(d){const s=norm(moonLon(d)-AYAN);return Math.floor(s/(360/28));}
+function signOf(d){const s=sunLon(d);const idx=Math.floor(s/30);const names=[0,1,2,3,4,5,6,7,8,9,10,11];return idx;}
+function hijriDay(d){
+  try{const f=new Intl.DateTimeFormat('en-u-ca-islamic-umalqura',{day:'numeric',timeZone:'Africa/Cairo'});
+    const p=f.formatToParts(d);const v=p.find(x=>x.type==='day');return parseInt(v.value,10);}catch(e){return null;}
+}
+// ===== المحرّك =====
+function letterOfDay(day){return ABJAD[(Math.min(Math.max(day,1),30)-1)%28];}
+function letterOfMansion(i){return ABJAD[Math.min(Math.max(i,0),27)];}
+function thirdOfMonth(day){return day<=10?1:day<=20?2:3;}
+function letterOfName(name,third){const L=name.replace(/[\s\u064B-\u065F\u0670\u0640]/g,'').split('');if(!L.length)return '';const i=third===1?0:2;return L[Math.min(i,L.length-1)];}
+function buildGrid(mothers){const c=[];for(let i=0;i<112;i++){const slot=i%4,cyc=Math.floor(i/4);const b=ABJAD.indexOf(mothers[slot]);c.push(ABJAD[((b<0?0:b)+cyc)%28]);}return c;}
+function run(){
+  const name=document.getElementById('name').value.trim()||'محمد';
+  const dstr=document.getElementById('date').value;
+  const d=dstr?new Date(dstr+'T12:00:00') : new Date();
+  let hd=hijriDay(d); if(!hd) hd=1;
+  const third=thirdOfMonth(hd);
+  const mIdx=parseInt(document.getElementById('mansion').value,10)||0;
+  const zIdx=parseInt(document.getElementById('sign').value,10)||0;
+  const m1=letterOfDay(hd), m2=letterOfMansion(mIdx), m3=ZODIAC[zIdx].l[0], m4=letterOfName(name,third);
+  const mothers=[m1,m2,m3,m4];
+  const cells=buildGrid(mothers);
+  const mot=cells.slice(-4);
+  const pos={book:mot[0],page:mot[1],line:ABJAD.indexOf(mot[2])+1,house:mot[3]};
+  const q=document.getElementById('q').value.trim();
+  let h='';
+  h+='<div class="card"><h2><span class="dot" style="background:#8b5cf6"></span>الأمهات الأربع</h2><div class="grid m4">';
+  const labels=['حرف اليوم','حرف المنزلة','حرف الطالع','حرف الاسم'];
+  mothers.forEach((m,i)=>{h+='<div class="mom"><div class="ch">'+m+'</div><div class="lb">'+labels[i]+'</div></div>';});
+  h+='</div>';
+  h+='<div style="margin-top:14px">';
+  h+='<div class="step"><div class="k">اليوم</div><div class="v">'+hd+' من الشهر العربي ← الحرف '+m1+'</div></div>';
+  h+='<div class="step"><div class="k">المنزلة</div><div class="v">'+MANSIONS[mIdx]+' (المنزلة '+(mIdx+1)+') ← الحرف '+m2+'</div></div>';
+  h+='<div class="step"><div class="k">الطالع</div><div class="v">'+ZODIAC[zIdx].n+' ← الحرف '+m3+'</div></div>';
+  h+='<div class="step"><div class="k">الاسم</div><div class="v">'+name+' في الثلث '+(third===1?'الأول':third===2?'الأوسط':'الأخير')+' ← الحرف '+m4+'</div></div>';
+  h+='</div>';
+  h+='<div class="q">القاعدة (ص ٧–٨): «فإن كان السؤال في الثلث الأول من الشهر والاسم ثلاثي تأخذ أول حرف لاسم السائل، وإن كان في الثلث الثاني تأخذ ثالث حرف اسم السائل».</div>';
+  h+='</div>';
+  h+='<div class="card"><h2><span class="dot" style="background:#f59e0b"></span>التكسير · جدول ١٤×٨</h2><div class="tk">';
+  cells.forEach((c,i)=>{h+='<div class="'+(i>=108?'hit':'')+'">'+c+'</div>';});
+  h+='</div><p class="small">آخر البيوت الأربعة (بالأحمر) هو «المتحصل». القاعدة (ص ٨): «ويكون آخر البيوت الأربعة هو المتحصل».</p></div>';
+  h+='<div class="card"><h2><span class="dot" style="background:#10b981"></span>المتحصل والموضع</h2><div class="chips">';
+  mot.forEach(m=>{h+='<span class="chip"><b>'+m+'</b></span>';});
+  h+='</div><div class="pos">';
+  h+='<div><div class="n">كتاب</div><div class="b">'+pos.book+'</div></div>';
+  h+='<div><div class="n">صحيفة</div><div class="b">'+pos.page+'</div></div>';
+  h+='<div><div class="n">سطر</div><div class="b">'+pos.line+'</div></div>';
+  h+='<div><div class="n">بيت</div><div class="b">'+pos.house+'</div></div>';
+  h+='</div>';
+  h+='<div class="warn" style="margin-top:14px">هنا بتقف الآلة. الكتاب بيقول: «فتدخل بتلك الحروف الأربعة في صحائف الجفر الجامع». والصحائف نفسها مش موجودة في أي نسخة وصلتنا، فمفيش جواب يتقرأ. اللي عندك هو المفتاح والموضع بالظبط، مش النتيجة.</div></div>';
+  if(q){h+='<div class="card"><h2><span class="dot" style="background:#22d3ee"></span>سؤالك</h2><p style="font-size:14.5px;line-height:1.85;color:#dbe4f7">'+q.replace(/[<>&]/g,'')+'</p><p class="small">السؤال نفسه مش داخل في حساب الأمهات في الطريق الأول. الكتاب بياخد التاريخ والمنزلة والبرج والاسم بس.</p></div>';}
+  const out=document.getElementById('out');out.innerHTML=h;out.classList.remove('hide');
+  out.scrollIntoView({behavior:'smooth',block:'start'});
+}
+// ===== بناء الواجهة =====
+function fillSelects(){
+  const s=document.getElementById('sign');ZODIAC.forEach((z,i)=>{const o=document.createElement('option');o.value=i;o.textContent=z.n;s.appendChild(o);});
+  const m=document.getElementById('mansion');MANSIONS.forEach((z,i)=>{const o=document.createElement('option');o.value=i;o.textContent=(i+1)+'. '+z;m.appendChild(o);});
+  const d=new Date();document.getElementById('date').value=d.toISOString().slice(0,10);
+  s.value=signOf(d);m.value=mansionOf(d);
+  document.getElementById('autoNote').textContent='اتحسب تلقائي من تاريخ النهاردة: '+MANSIONS[mansionOf(d)]+' و'+ZODIAC[signOf(d)].n+'. تقدر تعدّلهم.';
+}
+function fillTables(){
+  const ac=document.getElementById('abjadChips');ABJAD.forEach((l,i)=>{ac.insertAdjacentHTML('beforeend','<span class="chip"><b>'+l+'</b>'+(i+1)+'</span>');});
+  const hc=document.getElementById('ahatmiChips');AHATMI.flat().forEach(l=>{hc.insertAdjacentHTML('beforeend','<span class="chip"><b>'+l+'</b></span>');});
+  const mc=document.getElementById('manChips');MANSIONS.forEach((n,i)=>{mc.insertAdjacentHTML('beforeend','<span class="chip"><b>'+ABJAD[i]+'</b>'+n+'</span>');});
+  const zc=document.getElementById('zodChips');ZODIAC.forEach(z=>{zc.insertAdjacentHTML('beforeend','<span class="chip"><b>'+z.l.join(' ')+'</b>'+z.n+'</span>');});
+  const pb=document.getElementById('plBody');PLANETS.forEach(p=>{pb.insertAdjacentHTML('beforeend','<tr><td>'+p[0]+'</td><td>'+p[1]+'</td><td>'+p[2]+'</td></tr>');});
+  const db=document.getElementById('dayBody');let rows='';
+  for(let i=0;i<10;i++){rows+='<tr>';for(let k=0;k<3;k++){const day=i+1+k*10;rows+='<td>'+day+'</td><td class="g">'+letterOfDay(day)+'</td>';}rows+='</tr>';}
+  db.innerHTML=rows;
+  const cl=document.getElementById('chapList');
+  CHAPTERS.forEach(c=>{cl.insertAdjacentHTML('beforeend','<div class="chap"><div class="h"><span class="num">'+c[0]+'</span><span class="tt">'+c[1]+'</span><span class="pg">ص '+c[2]+'</span></div><p>'+c[3]+'</p></div>');});
+}
+document.querySelectorAll('.tab').forEach(t=>{t.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(x=>x.classList.remove('on'));t.classList.add('on');
+  ['calc','tables','chap','verify'].forEach(v=>{document.getElementById('v-'+v).classList.toggle('hide',v!==t.dataset.t);});
+  window.scrollTo({top:0,behavior:'smooth'});
+});});
+document.getElementById('run').addEventListener('click',run);
+fillSelects();fillTables();
+</script>
+</body>
+</html>
