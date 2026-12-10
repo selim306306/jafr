@@ -184,6 +184,13 @@ a{color:#8fb0ff}
     <p style="font-size:14px;line-height:1.9;color:#c8d5f0;margin-top:10px">فالآلة بتطلع المفاتيح والموضع بدقة، ومابتطلعش الجواب. أي حد يقول لك إنه بيطلع الجواب من غير الصحائف، بيخمّن.</p>
   </div>
   <div class="card">
+    <h2><span class="dot" style="background:#a855f7"></span>اللي مش موجود في الكتاب</h2>
+    <div class="step"><div class="k">١</div><div class="v"><b>الصحائف.</b> ٢٨ صحيفة × ٢٨ سطر × ٢٨ بيت، اللي بيتقرأ منها الجواب. مش موجودة في المطبوع ولا في المخطوط.</div></div>
+    <div class="step"><div class="k">٢</div><div class="v"><b>جدول المنازل الـ٢٨.</b> النص بيحيل عليه في ص ٧ («كما هو مسطور في الجدول الآن في الخاتمة») لكن الخاتمة فيها بروج وكواكب وأيام وبس. فحروف المنازل في التطبيق مبنية على القاعدة المكتوبة مش على جدول.</div></div>
+    <div class="step"><div class="k">٣</div><div class="v"><b>قاعدة التكسير.</b> جملة ص ٨ مضطربة ومبتورة، وجدول ص ٩ مثال محلول لسؤال واحد. مفيش قاعدة عامة قاطعة.</div></div>
+    <div class="step"><div class="k">٤</div><div class="v"><b>خطوات الطريق الثاني.</b> الاستنطاق والمستنطق والمرتفع والمستحضرة مذكورة بالاسم من غير تعريف ولا مثال.</div></div>
+  </div>
+  <div class="card">
     <h2><span class="dot" style="background:#22d3ee"></span>المصادر</h2>
     <p class="small">المطبوع: مطبعة الكليات الأزهرية، ٣٥ صفحة، نسخة مصورة على
       <a href="https://archive.org/details/20220921_20220921_0021" target="_blank" rel="noopener">archive.org</a>.
@@ -198,6 +205,9 @@ const ABJAD='ابجدهوزحطيكلمنسعفصقرشتثخذضظغ'.split('')
 const MANSIONS=['الشرطين','البطين','الثريا','الدبران','الهقعة','الهنعة','الذراع','النثرة','الطرف','الجبهة','الزبرة','الصرفة','العواء','السماك','الغفر','الزبانى','الإكليل','القلب','الشولة','النعائم','البلدة','سعد الذابح','سعد بلع','سعد السعود','سعد الأخبية','الفرغ المقدم','الفرغ المؤخر','الرشا'];
 const ZODIAC=[{n:'الحمل',l:['ن','ح','ف']},{n:'الثور',l:['غ','ظ','م','ذ']},{n:'الجوزاء',l:['خ','ي','ض']},{n:'السرطان',l:['ص','ل','د','ر']},{n:'الأسد',l:['د','ط','ح']},{n:'السنبلة',l:['ر','ب','ق']},{n:'الميزان',l:['ض','ج']},{n:'العقرب',l:['ر','ت','ن']},{n:'القوس',l:['و','د','ش']},{n:'الجدي',l:['ص','ذ']},{n:'الدلو',l:['ط','ل','ك','ح','ت']},{n:'الحوت',l:['ح','ف']}];
 const AHATMI=[['ا','ه','ط','م','ف','ش','ذ'],['ب','و','ي','ن','ص','ت','ض'],['ج','ز','ك','س','ق','ث','ظ'],['د','ح','ل','ع','ر','خ','غ']];
+const VAL={ا:1,ب:2,ج:3,د:4,ه:5,و:6,ز:7,ح:8,ط:9,ي:10,ك:20,ل:30,م:40,ن:50,س:60,ع:70,ف:80,ص:90,ق:100,ر:200,ش:300,ت:400,ث:500,خ:600,ذ:700,ض:800,ظ:900,غ:1000};
+const fmt=n=>String(n).replace(/[0-9]/g,d=>'٠١٢٣٤٥٦٧٨٩'[d]);
+const DOTS={ا:0,ب:1,ج:1,د:1,ه:0,و:0,ز:1,ح:0,ط:0,ي:2,ك:0,ل:0,م:0,ن:1,س:3,ع:0,ف:1,ص:1,ق:2,ر:0,ش:3,ت:2,ث:3,خ:1,ذ:1,ض:1,ظ:1,غ:1};
 const PLANETS=[['القمر','٣٦٠','أدوار'],['عطارد','٣٣٠','درج'],['الزهرة','٢٨٢٨','منازل'],['الشمس','١٢١٢','بروج'],['المريخ','٩٩','أفلاك'],['المشتري','٧٧','دراري'],['زحل','٤٤','طبائع']];
 const CHAPTERS=[
  ['١','باب مدينة العلوم','٤','المفتتح. علي على منبر الكوفة وخطبة البيان: «سلوني قبل أن تفقدوني، سلوني عن طرق السماء فإني أعرف بها من طرق الأرض». جعفر الصادق حاضر، كتب ما سمعه على رقّ من جلد الجفر، ثم رتّبه وبوّبه وحوّله إلى رموز حروف. وفيه حكاية التفاحتين وقول النبي: «يا بن أعقب قدّم وأخّر، فإن من أفشى سر الربوبية كفر».'],
@@ -242,6 +252,12 @@ function run(){
   const mot=cells.slice(-4);
   const pos={book:mot[0],page:mot[1],line:ABJAD.indexOf(mot[2])+1,house:mot[3]};
   const q=document.getElementById('q').value.trim();
+  const clean=(q||name).replace(/[^\u0621-\u064A\s]/g,'').replace(/\s/g,'');
+  const L=clean.split('');
+  const sum=L.reduce((s,c)=>s+(VAL[c]||0),0);
+  const dots=L.reduce((s,c)=>s+(DOTS[c]||0),0);
+  const alef=L.filter(c=>'اأإآ'.includes(c)).length;
+  const kabir=sum+L.length+alef;
   let h='';
   h+='<div class="card"><h2><span class="dot" style="background:#8b5cf6"></span>الأمهات الأربع</h2><div class="grid m4">';
   const labels=['حرف اليوم','حرف المنزلة','حرف الطالع','حرف الاسم'];
@@ -249,21 +265,32 @@ function run(){
   h+='</div>';
   h+='<div style="margin-top:14px">';
   h+='<div class="step"><div class="k">اليوم</div><div class="v">'+hd+' من الشهر العربي ← الحرف '+m1+'</div></div>';
-  h+='<div class="step"><div class="k">المنزلة</div><div class="v">'+MANSIONS[mIdx]+' (المنزلة '+(mIdx+1)+') ← الحرف '+m2+'</div></div>';
+  h+='<div class="step"><div class="k">المنزلة</div><div class="v">'+MANSIONS[mIdx]+' (المنزلة '+fmt(mIdx+1)+') ← الحرف '+m2+'</div></div>';
   h+='<div class="step"><div class="k">الطالع</div><div class="v">'+ZODIAC[zIdx].n+' ← الحرف '+m3+'</div></div>';
   h+='<div class="step"><div class="k">الاسم</div><div class="v">'+name+' في الثلث '+(third===1?'الأول':third===2?'الأوسط':'الأخير')+' ← الحرف '+m4+'</div></div>';
   h+='</div>';
   h+='<div class="q">القاعدة (ص ٧–٨): «فإن كان السؤال في الثلث الأول من الشهر والاسم ثلاثي تأخذ أول حرف لاسم السائل، وإن كان في الثلث الثاني تأخذ ثالث حرف اسم السائل».</div>';
   h+='</div>';
-  h+='<div class="card"><h2><span class="dot" style="background:#f59e0b"></span>التكسير · جدول ١٤×٨</h2><div class="tk">';
+  h+='<div class="card"><h2><span class="dot" style="background:#22d3ee"></span>المداخل الثلاثة</h2>';
+  h+='<p class="small" style="margin-top:0">من الطريق الثاني (ص ٩–١٠): «تأخذ أعداد حروف السؤال وعدد حروفها وعدد نقطها… فيجمع أعداد حروف السؤال وعددها وعدد العلم وعدد الألفا فتسمى مدخل كبير… ثم يجمع عدد نقط حروف السؤال وتسمى مدخل النقط… وعدد الحروف وهو المسمى بمدخل الحروف». وده اللي بيخلي السؤال نفسه يدخل في الحساب.</p>';
+  h+='<div class="pos" style="grid-template-columns:repeat(2,1fr)">';
+  h+='<div><div class="n">مجموع أعداد الحروف</div><div class="b">'+fmt(sum)+'</div></div>';
+  h+='<div><div class="n">عدد الحروف</div><div class="b">'+fmt(L.length)+'</div></div>';
+  h+='<div><div class="n">عدد النقط</div><div class="b">'+fmt(dots)+'</div></div>';
+  h+='<div><div class="n">عدد الألف</div><div class="b">'+fmt(alef)+'</div></div>';
+  h+='</div>';
+  h+='<div class="chips" style="margin-top:12px"><span class="chip"><b>'+kabir+'</b>المدخل الكبير (مجموع الأعداد + عددها + الألف)</span><span class="chip"><b>'+dots+'</b>مدخل النقط</span><span class="chip"><b>'+L.length+'</b>مدخل الحروف</span></div>';
+  h+='<p class="small">النص بيقول «وعدد العلم» ومش بيوضح المقصود، فالمدخل الكبير محسوب من الأعداد وعدد الحروف وعدد الألف. والنص بعد كده بيسمّي خطوات (الاستنطاق، المستنطق، المرتفع، نظير الأهطمي، نظير الأبجدي، المستحضرة) من غير تعريف دقيق ولا مثال محلول، فمش محسوبة هنا.</p>';
+  h+='</div>';
+  h+='<div class="card"><h2><span class="dot" style="background:#f59e0b"></span>محاكاة التكسير · جدول ١٤×٨</h2><div class="tk">';
   cells.forEach((c,i)=>{h+='<div class="'+(i>=108?'hit':'')+'">'+c+'</div>';});
-  h+='</div><p class="small">آخر البيوت الأربعة (بالأحمر) هو «المتحصل». القاعدة (ص ٨): «ويكون آخر البيوت الأربعة هو المتحصل».</p></div>';
+  h+='</div><p class="small">آخر البيوت الأربعة (بالأحمر) هو «المتحصل» على قول ص ٨. <b>تنبيه:</b> قاعدة ملء الجدول في النص مضطربة في موضعين، وجدول ص ٩ المطبوع هو مثال محلول لسؤال واحد مش قالب عام. فالجَدول فوق <b>محاكاة</b> للقاعدة المكتوبة، مش نقلاً عن الكتاب. المتحصل المبني عليه في الكارت اللي بعده محاكاة كمان.</p></div>';
   h+='<div class="card"><h2><span class="dot" style="background:#10b981"></span>المتحصل والموضع</h2><div class="chips">';
   mot.forEach(m=>{h+='<span class="chip"><b>'+m+'</b></span>';});
   h+='</div><div class="pos">';
   h+='<div><div class="n">كتاب</div><div class="b">'+pos.book+'</div></div>';
   h+='<div><div class="n">صحيفة</div><div class="b">'+pos.page+'</div></div>';
-  h+='<div><div class="n">سطر</div><div class="b">'+pos.line+'</div></div>';
+  h+='<div><div class="n">سطر</div><div class="b">'+fmt(pos.line)+'</div></div>';
   h+='<div><div class="n">بيت</div><div class="b">'+pos.house+'</div></div>';
   h+='</div>';
   h+='<div class="warn" style="margin-top:14px">هنا بتقف الآلة. الكتاب بيقول: «فتدخل بتلك الحروف الأربعة في صحائف الجفر الجامع». والصحائف نفسها مش موجودة في أي نسخة وصلتنا، فمفيش جواب يتقرأ. اللي عندك هو المفتاح والموضع بالظبط، مش النتيجة.</div></div>';
@@ -274,19 +301,19 @@ function run(){
 // ===== بناء الواجهة =====
 function fillSelects(){
   const s=document.getElementById('sign');ZODIAC.forEach((z,i)=>{const o=document.createElement('option');o.value=i;o.textContent=z.n;s.appendChild(o);});
-  const m=document.getElementById('mansion');MANSIONS.forEach((z,i)=>{const o=document.createElement('option');o.value=i;o.textContent=(i+1)+'. '+z;m.appendChild(o);});
+  const m=document.getElementById('mansion');MANSIONS.forEach((z,i)=>{const o=document.createElement('option');o.value=i;o.textContent=fmt(i+1)+'. '+z;m.appendChild(o);});
   const d=new Date();document.getElementById('date').value=d.toISOString().slice(0,10);
   s.value=signOf(d);m.value=mansionOf(d);
   document.getElementById('autoNote').textContent='اتحسب تلقائي من تاريخ النهاردة: '+MANSIONS[mansionOf(d)]+' و'+ZODIAC[signOf(d)].n+'. تقدر تعدّلهم.';
 }
 function fillTables(){
-  const ac=document.getElementById('abjadChips');ABJAD.forEach((l,i)=>{ac.insertAdjacentHTML('beforeend','<span class="chip"><b>'+l+'</b>'+(i+1)+'</span>');});
+  const ac=document.getElementById('abjadChips');ABJAD.forEach((l,i)=>{ac.insertAdjacentHTML('beforeend','<span class="chip"><b>'+l+'</b>'+fmt(i+1)+'</span>');});
   const hc=document.getElementById('ahatmiChips');AHATMI.flat().forEach(l=>{hc.insertAdjacentHTML('beforeend','<span class="chip"><b>'+l+'</b></span>');});
   const mc=document.getElementById('manChips');MANSIONS.forEach((n,i)=>{mc.insertAdjacentHTML('beforeend','<span class="chip"><b>'+ABJAD[i]+'</b>'+n+'</span>');});
   const zc=document.getElementById('zodChips');ZODIAC.forEach(z=>{zc.insertAdjacentHTML('beforeend','<span class="chip"><b>'+z.l.join(' ')+'</b>'+z.n+'</span>');});
   const pb=document.getElementById('plBody');PLANETS.forEach(p=>{pb.insertAdjacentHTML('beforeend','<tr><td>'+p[0]+'</td><td>'+p[1]+'</td><td>'+p[2]+'</td></tr>');});
   const db=document.getElementById('dayBody');let rows='';
-  for(let i=0;i<10;i++){rows+='<tr>';for(let k=0;k<3;k++){const day=i+1+k*10;rows+='<td>'+day+'</td><td class="g">'+letterOfDay(day)+'</td>';}rows+='</tr>';}
+  for(let i=0;i<10;i++){rows+='<tr>';for(let k=0;k<3;k++){const day=i+1+k*10;rows+='<td>'+fmt(day)+'</td><td class="g">'+letterOfDay(day)+'</td>';}rows+='</tr>';}
   db.innerHTML=rows;
   const cl=document.getElementById('chapList');
   CHAPTERS.forEach(c=>{cl.insertAdjacentHTML('beforeend','<div class="chap"><div class="h"><span class="num">'+c[0]+'</span><span class="tt">'+c[1]+'</span><span class="pg">ص '+c[2]+'</span></div><p>'+c[3]+'</p></div>');});
